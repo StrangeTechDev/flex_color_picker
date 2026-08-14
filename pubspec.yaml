@@ -24,10 +24,12 @@ topics:
   - rgb
 
 environment:
-  sdk: '>=3.6.0 <4.0.0'
-  flutter: '>=3.38.0'
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
 
 dependencies:
+  cupertino_ui: ^1.0.0
+  material_ui: ^1.0.0
   # FlexSeedScheme package, by Mike Rydstrom, rydmike.com (@rydmike).
   # https://pub.dev/packages/flex_seed_scheme
   flex_seed_scheme: ^4.0.0
